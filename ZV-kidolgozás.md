@@ -1268,11 +1268,11 @@ Forrás: Chollo jegyzet, NotebookLM, tankönyvek
 
 ```mermaid
 flowchart TD
-    A[Forráskód (Magas szintű nyelv)] --> B{Működési elv}
-    B -->|Értelmező (Interpreter)| C[Soronkénti fordítás és azonnali futtatás <br/> pl. Python]
-    B -->|Fordító (Compiler)| D[Teljes kód lefordítása gépi kóddá <br/> pl. C++]
-    D --> E[Futtatható állomány exe]
-    E --> F[Futás]
+    A["Forráskód (Magas szintű nyelv)"] --> B{"Működési elv"}
+    B -->|"Értelmező (Interpreter)"| C["Soronkénti fordítás és azonnali futtatás <br/> pl. Python"]
+    B -->|"Fordító (Compiler)"| D["Teljes kód lefordítása gépi kóddá <br/> pl. C++"]
+    D --> E["Futtatható állomány (.exe)"]
+    E --> F["Futás"]
 ```
 
 - **Típusok, automatikus és dinamikus változók**
