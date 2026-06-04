@@ -2813,7 +2813,7 @@ Míg a hagyományos célok sokszor általánosak, a tanulási eredménynek speci
         - *Titoktartás vs. Segítségnyújtás*: Ha a diák bizalmas információt oszt meg a tanárral (pl. családi bántalmazásról), a pedagógus dilemmába kerülhet a titoktartás és a gyermekvédelmi jelzőrendszer értesítésének kötelezettsége között. A jog és az etika ilyenkor a gyermek fizikai és lelki épségének védelmét (a jelzést) írja elő, de ezt a diákkal is transzparensen, empatikusan kell kommunikálni.
         - *Szerepkonfliktusok*: Gyakran előfordul, hogy az iskola formális, merev elvárásai és a diák egyéni, pszichológiai szükségletei ütköznek. A tanár ilyenkor etikai kihívással néz szembe: végrehajtó hivatalnokként, vagy segítő emberként lépjen-e fel. Az identitásában stabil, hatékony tanár képes ezt a konfliktust az osztálytermi klíma és az empátia javára feloldani.
 
-## C8. tétel: Autonómia és felelősségvállalás
+## C8. tétel: Autonómia és felelősségvállalás
 
 > az iskola mint szervezet, a szervezet jellemzői; autonómia; engedelmeskedés a hatalomnak; a nevelőtestület mint csoport
 
