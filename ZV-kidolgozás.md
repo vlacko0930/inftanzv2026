@@ -2534,3 +2534,312 @@ flowchart TD
 - **A szülők és a kortársak bevonása**
     - **Szülők képzése**: A felnőttek jelentős része nincs tisztában a gyerekek által használt felületekkel és a rájuk leselkedő veszélyekkel. Az iskolának (és kiemelten az informatikatanárnak, akinek a tudását a szülők hitelesebbnek fogadják el) **képzéseket kell szerveznie a szülők számára**, hogy megtanulják a mediáció és a biztonsági beállítások fontosságát.
     - **Kortársmentor (Kortárssegítő) programok**: A felmérések szerint az áldozatok az esetek 67%-ában a barátaikkal beszélik meg először a zaklatást. Az iskola kiképezhet kortársmentorokat, akiknek feladata a kirekesztett diákok bevonása a közösségbe, a problémák észlelése és az áldozatok lelki támogatása. Az informatikatanár ezen mentorok technikai és digitális felkészítését is magára vállalhatja.
+
+> C tételek forrásai: rendelkezésre álló szakirodalom, NotebookLM
+
+## C1. tétel: A tanuló személyiségének fejlesztése, az egyéni bánásmód érvényesítése
+
+> énfejlődés; szocializáció: családi és intézményes nevelés; tanulási nehézség, diszlexia; hátrányos helyzet; magatartási probléma
+
+- **Szocializáció: Családi és intézményes nevelés**
+    - A szocializáció az a folyamat, amelynek során a biológiai egyén társas lénnyé válik, és fokozatosan elsajátítja az adott kultúra és társadalom normáit, ismereteit.
+    - **Elsődleges szocializáció (Család)**: A korai évek és az anya-gyermek kötődés kitüntetett fontosságú a fejlődésben. A család mintegy szűrőként működik: a gyermek a család értékrendjén átszűrve találkozik a társadalommal. A megfelelő szülői nevelési stílus és az érzelmi biztonság alapozza meg a gyerek későbbi iskolai beilleszkedését és teljesítményét.
+    - **Másodlagos szocializáció (Iskola)**: Az iskola a tágabb társadalom szerkezetét és szerepeit tükrözi. Itt a gyerek megtapasztalja, hogy sikere a teljesítményétől és a szabályok elsajátításától függ. **Pedagógiai alapelv**, hogy az intézményes nevelés akkor a leghatékonyabb, ha rá tud épülni a családi szocializációra, megérti és elismeri az otthonról hozott értékeket.
+
+- **Az „én” fogalma és az énfejlődés az iskolában**
+    - A személyiségünk magja az „én” (szelf), azaz ahogyan önmagunkra gondolunk. Ennek központi eleme az **önértékelés (önbecsülés)**, amely azt mutatja meg, mennyire tartjuk magunkat értékesnek vagy kompetensnek.
+    - **Az iskola hatása az énképre**: Míg a családban a gyermeket (jó esetben) feltétel nélkül elfogadják, az iskolában folyamatos, mindennapos értékelésnek (osztályzatok, dicséret, szidás) van kitéve, ami drasztikusan formálja az énképét.
+    - **Szociális összehasonlítás**: Kisiskolás kortól a gyerekek önmagukat a kortársaikhoz (és a tanári elvárásokhoz) mérik. Ha egy rossz tanuló folytonos kudarcot él meg, énképe negatívvá válik, ami **alulteljesítéshez** vezet (pl. védekezésből visszautasítja a feladatokat, vagy azt mondja: „én ehhez úgyis buta vagyok”).
+    - **A pedagógus feladata**: Carl Rogers humanisztikus pszichológiája szerint a „teljességgel működő személyiség” kibontakozásához az iskolában is szükség van a **feltétel nélküli elfogadásra**. A tanárnak segítenie kell a diákot abban, hogy a reális önértékelése kialakuljon, és az iskolai kudarcot ne a képességei teljes hiányának, hanem például a megváltoztatható erőfeszítés hiányának tulajdonítsa.
+
+- **Iskolai tanulásra való készenlét, tanulási nehézségek és diszlexia**
+    - A tanulásra való készenlét nemcsak kognitív (gondolkodási) fejlettséget jelent, hanem **viselkedésszabályozási és érzelmi (motivációs)** érettséget is (pl. a gyerek tudjon figyelni, a padban ülni, indulatait késleltetni).
+    - **Speciális tanulási nehézség (Zavar)**: Akkor beszélünk róla, ha egy *átlagos vagy átlag feletti intelligenciájú* gyerek – a normális oktatási körülmények ellenére – jelentős elmaradást mutat az olvasás, írás vagy számolás területén. Nem értelmi fogyatékosság vagy érzékszervi hiányosság okozza.
+    - **Diszlexia (Olvasási zavar)**: Hátterében vizuális vagy fonológiai (beszédhang-feldolgozási) kognitív zavarok állnak. Tünete a lassú, akadozó olvasás, a betűtévesztés. 
+    - **Pszichológiai veszélye**: A diszlexiás gyerek a sorozatos kudarcok miatt másodlagos pszichés sérüléseket szenvedhet (pl. szorongás), és lemond a tanulásról. Az egyéni bánásmód keretében a pedagógusnak sikerélményt kell biztosítania számára más (pl. szóbeli) területeken.
+
+- **Hátrányos helyzet: Amikor nem a gyerekkel van a baj...**
+    - A pedagógusok hajlamosak a tanulási és viselkedési problémákat kizárólag a gyerek képességhiányának vagy a rossz családi háttérnek tulajdonítani, elfelejtve az iskola és a pedagógiai módszerek felelősségét.
+    - **Az esélyegyenlőtlenség okai**: Az iskola egy meghatározott (középosztálybeli) értékrendet, kultúrát és nyelvet vár el. A hátrányos szocioökonómiai státuszú (alacsonyabb jövedelmű, alacsonyabb iskolázottságú szülőkkel rendelkező) gyerekek sokszor azért teljesítenek rosszul, mert otthoni kultúrájuk és az iskola elvárásai nem illenek össze. Esetükben a továbbtanulási szándék is sokkal alacsonyabb.
+    - Ezt a helyzetet tovább ronthatja a **Pygmalion-effektus** (önbeteljesítő jóslat), amikor a tanár a gyerek származása alapján eleve kevesebbet vár el tőle.
+    - A pedagógus feladata a **reziliencia** (rugalmas ellenálló képesség) és a belső kontrollos attitűd fejlesztése, amely segít a hátrányok leküzdésében. 
+
+- **Magatartási problémák okai és pedagógiai kezelésük**
+    - **Fogalma**: Problémásnak azt a viselkedést nevezzük, amely az adott életkorban és szociális közegben elvárt (átlagos) magatartástól negatív irányban eltér, és zavarja a tanórát vagy a közösséget.
+    - **Okai (Multikauzális háttér)**:
+        1. *Biológiai tényezők*: Az idegrendszer sajátosságai, temperamentum, fáradékonyság.
+        2. *Pszichoszociális tényezők*: Családi konfliktusok, válás, érzelmi biztonság hiánya, vagy maga az iskolai kudarc és a rossz tanítási módszer.
+    - **Megoldási javaslatok és a pedagógus eszközei**:
+        - **A tett és a személy szétválasztása**: Alapszabály, hogy soha ne a gyermek személyiségét (pl. „rossz vagy”), hanem a konkrét, megváltoztatható viselkedését kritizáljuk (pl. „zavar, hogy beszélgetsz”).
+        - **„Tedd dicsérhetővé!”**: A magatartászavaros gyerek a negatív figyelemhez van szokva. A tanárnak meg kell ragadnia a legkisebb pozitívumot is, és azt kell megdicsérnie, hogy a gyerek érezze az elfogadást.
+        - **Segítő beszélgetés**: A prédikálás, utasítás vagy azonnali büntetés helyett értő figyelemmel (aktív hallgatással) kell odafordulni a diákhoz, hogy meg tudja fogalmazni a frusztrációját, és ne a viselkedésével kelljen azt „kijátszania” magából.
+
+```mermaid
+flowchart TD
+    A[A tanuló személyiségének fejlesztése] --> B[Szocializációs háttér]
+    A --> C[Énkép és Önértékelés]
+    A --> D[Tanulási és Magatartási nehézségek]
+
+    B --> B1[Család: Érzelmi alapok, minták]
+    B --> B2[Iskola: Társadalmi normák, kortársak]
+    
+    C --> C1[Tanári értékelés hatása]
+    C --> C2[Szociális összehasonlítás]
+    
+    D --> D1[Hátrányos helyzet: Kulturális különbségek]
+    D --> D2[Diszlexia: Specifikus, kognitív zavar]
+    D --> D3[Magatartási zavar: Bio-pszicho-szociális okok]
+    
+    D3 --> E[Pedagógiai megoldások: <br> Elfogadás, Tett/Személy szétválasztása, Dicséret]
+```
+
+## C2. tétel: A tanulói csoportok, közösségek alakulásának segítése, fejlesztése
+
+> az osztály mint csoport, csoportfolyamatok, feladatvégzés csoportban; normák és normaszegés; népszerűség és elutasítás; versengés és együttműködés
+
+- **Az osztály mint csoport és a csoportfolyamatok**
+    - Az iskolai osztály alapvetően egy **formális csoport**, amelyet meghatározott célból (tanulás, oktatás) hoznak létre mesterségesen, a tagok kezdetben gyakran nem is ismerik egymást. A formális kereteken belül azonban rokonszenv alapján hamar kialakulnak az **informális csoportok** is, amelyek elsősorban érzelmi támaszt nyújtanak.
+    - **A csoportfejlődés fázisai**: Ahhoz, hogy egy osztály valódi, jól működő közösséggé váljon, időre és meghatározott fejlődési szakaszokra van szükség:
+        1. *Alakulás (forming)*: A tagok ismerkednek, bemutatják önmagukat. A pedagógus ezt gólyatáborral vagy közös játékokkal, kirándulásokkal segítheti
+        2. *Viharzás (storming)*: Kialakul a hierarchia, megtörténik a státusok és szerepek (pl. ki lesz a vezető) elosztása, ami gyakran konfliktusokkal jár.
+        3. *Normaképzés (norming)*: A csoport kialakítja a saját belső szabályrendszerét, amihez a tagoknak igazodniuk kell.
+        4. *Működés (performing)*: Ha a csoport sikeresen túljutott az előző szakaszokon, a feladatok (tanulás) megoldására tud koncentrálni.
+        5. *Megszűnés (ending)*: A közös cél elérése (pl. ballagás) után a csoport felbomlik.
+    - **A működő csoport jellemzői**: Sherif klasszikus táborkísérletei alapján egy csoportot a közös célok, az együttes tevékenység, a kialakult hierarchia és szerepek, a csoportszokások, valamint a tagokban kialakuló **„mi”-tudat** (a csoporthoz tartozás erős érzése) jellemez.
+
+- **Népszerűség, elutasítás és a csoportszerkezet**
+    - A csoportban elfoglalt hely (státus) erősen befolyásolja a tanulók önértékelését és iskolai jólétét. A népszerűség okai az életkorral változnak: a szociális ügyesség, az empátia, a konfliktusmegoldó képesség, valamint a fizikai vonzerő növeli az elfogadottságot, míg a furcsa vagy agresszív viselkedés rontja azt.
+    - **Szociometriai típusok**: A választások alapján megkülönböztetünk *népszerű* (sok pozitív választás), *szeretetre méltó* (kevés, de pozitív választás), *elszigetelt* (kevés, és többnyire negatív választás), valamint *visszautasított* (sok negatív választás) tanulókat.
+    - A pedagógusnak a szociometria (pl. Mérei-féle több szempontú szociometria) felvételével érdemes feltérképeznie az osztály rejtett kapcsolati hálóját.
+    - *Pedagógiai kihívás*: Az elutasított (peremre szorult) gyerekek egy esetleges iskolaváltás után („tiszta lap”) is hajlamosak újra reprodukálni a korábbi visszautasított helyzetüket. Ezért az elszigetelődésen az osztály légkörének tudatos, elfogadást célzó formálásával kell segíteni.
+
+- **Normák, normaszegés és csoporthoz igazodás**
+    - A **csoportnormák** a közösség által elfogadott és elvárt viselkedési szabályok. A tanulók korábbi iskolai és családi tapasztalataikból is hoznak magukkal normákat.
+    - **Csoportnyomás és konformitás**: Solomon Asch kísérletei rávilágítottak, hogy a csoport nyomása alatt a személyek gyakran a nyilvánvalóan helytelen válaszokat is elfogadják. Ennek oka lehet az önbizalomhiány (azt hiszik, a többiek jobban tudják) vagy a **behódolás** (félnek a csoport rosszallásától vagy a kinevetéstől).
+    - **Normaszegés és egyéniségvesztés**: Csoportban a felelősségvállalás megoszlik, így a tanulók (főleg felügyelet nélkül) hajlamosabbak a normaszegésre, rongálásra, vagy a gyengébbek bántalmazására. Ezt az egyéni felelősség fokozásával lehet ellensúlyozni.
+    - **Normák mint öndefiníciók**: Előfordul, hogy egy gyengébb tanulmányi eredményű osztály az önbecsülése védelmében az iskola normáival való *ellenazonosulást* választja (pl. a nem tanulást vagy a tanárokkal való nyílt szembenállást tartják „vagányságnak”).
+    - **A pedagógus feladata (Tudatos normaalakítás)**: Thomas Gordon javaslata alapján érdemes a szabályokat a tanulókkal közösen, a szempontjaikat bevonva megalkotni (szabályalkotó gyűlés). A közösen hozott normákat a diákok sajátjuknak érzik, így sokkal inkább betartják és egymással is betartatják azokat.
+
+- **Feladatvégzés csoportban: Társas serkentés és lazsálás**
+    - **Társas serkentés (Facilitáció)**: A társak puszta jelenléte az egyszerű vagy jól begyakorolt feladatoknál növeli az izgalmi (arousal) szintet, ami javítja a teljesítményt.
+    - **Társas gátlás (Inhibíció)**: Bonyolult, új vagy még nem elsajátított feladatoknál a társak (közönség) jelenléte rontja a teljesítményt a fellépő szorongás miatt.
+    - **Társas lazsálás**: Csoportos feladatvégzéskor az egyén hajlamos kevesebb energiát befektetni, mint ha egyedül dolgozna. Ennek *motivációs oka* (azt gondolja, majd a többiek megcsinálják, elvész az egyéni felelősség) és *koordinációs oka* (a tagok akadályozzák egymást a munkaszervezés hiánya miatt) egyaránt lehet.
+
+- **Versengés és együttműködés (Kooperáció)**
+    - **Versengés**: Növeli az izgalmat és az egyéni teljesítményt az egyszerű feladatokban. A csoportok közötti versengés (pl. sportversenyek) kifejezetten növeli a saját csoporton belüli összetartást (kohéziót). Hátránya viszont, hogy szorongást kelt, ellenségességhez vezethet, a folyamatosan vesztes diákok pedig feladhatják a próbálkozást.
+    - **Együttműködés (Kooperáció)**: A modern társadalomban a kooperatív készségek elengedhetetlenek. Bár az iskolában a versengés dominál, a pedagógusnak törekednie kell az együttműködést igénylő **kooperatív munkaszervezési formák** alkalmazására.
+    - **Kooperatív technikák**: Lényegük a résztvevők *kölcsönös egymásrautaltsága* (interdependencia), ahol a feladatot csak közösen tudják megoldani.
+        - *Mozaik I. és II. (Jigsaw)*: A tananyagot részekre bontják. Minden csoporttag egy adott rész „szakértője” lesz, amit a többieknek neki kell megtanítania. Így mindenki munkájára szükség van a sikerhez.
+        - *Csoportjutalom egyéni teljesítményért*: A csoport értékelését a tagok egyéni fejlődésének átlaga adja, így a diákok érdekeltté válnak abban, hogy a gyengébb társaiknak is segítsenek (tutortanítás).
+    - **A csoportos feladatok típusai**: A teljesítmény értékelése szempontjából beszélhetünk *additív* feladatról (pl. kötélhúzás, a teljesítmények összeadódnak), *kiegyenlítő* feladatról (az átlag számít), *elválasztó* feladatról (a legjobb tag megoldása a csoport eredménye) és *konjunktív* feladatról (a leggyengébb tag határozza meg a sikert, pl. hegymászás).
+
+## C3. tétel: Szakmódszertani és szaktárgyi tudás
+
+> ismeretek elsajátítása, megértés; tudástranszfer; képességek fejlesztése, taneszközök típusai és alkalmazásuk a szaktárgyak oktatásában
+
+- **Ismeretek elsajátítása és a megértés folyamata**
+    - A modern kognitív pszichológia és oktatáselmélet a tudást két fő komponensre osztja: az ismeret jellegű, ténybeli tudást **deklaratív (vagy propozicionális) tudásnak**, míg a képesség jellegű, folyamatokra vonatkozó tudást **procedurális tudásnak** nevezi.
+    - **A megértés (kognitív sémák)**: Az emberi elme az információkat nem elszigetelten, hanem hálózatokba, úgynevezett kognitív sémákba és mentális modellekbe szervezve tárolja. A megértés az a folyamat, amikor a tanuló az új információt képes beilleszteni a már meglévő tudásrendszerébe, vagyis kapcsolatot teremt az új és a régi tudás között. 
+    - A nem megfelelően, megértés nélkül megtanult (bemagolt) ismeretek elszigetelt, "tehetetlen ballasztként" jelennek meg, ami a tanuló számára életszerű helyzetekben használhatatlan.
+    - **Tévképzetek és fogalmi váltás**: A gyerekek a hétköznapi tapasztalataik alapján is építenek sémákat (naiv elméleteket), amelyek gyakran ellentmondanak a tudományos tényeknek. Ezeket **tévképzeteknek (misconceptions)** nevezzük. A sikeres tanulás (fogalmi váltás) lényegében az, amikor a pedagógus ezeket a tévképzeteket a gyerekek kognitív struktúrájából eltávolítja, és megfelelő szakértői, tudományos koncepciókkal helyettesíti.
+    - **A megértés szintjei**: Különbséget tehetünk a csak az iskolai feladatmegoldásban működő *skolasztikus megértés*, és az adott tudományág fogalmi rendszerének átlátását bizonyító *diszciplináris megértés* között. A pedagógus célja a **megértést elősegítő tanítás (teaching for understanding)** megvalósítása, amit például a tananyag többszörös kontextusba helyezésével, a gyakorlati és tudományos példák összekapcsolásával érhet el.
+
+- **A tudástranszfer (Az ismeretek alkalmazása)**
+    - A transzfer a megszerzett tudás **új, a tanulásitól eltérő helyzetekben (új tartalmakon, kontextusban) való alkalmazásának képessége**.
+    - Bár az iskolai oktatás nagymértékben épít a transzferre, a kísérletek rávilágítottak, hogy a tudás átvitele **nem automatikus**. A tanulók iskolai tudása sokszor "kompartmentalizált", elszigetelt marad a hétköznapi élettől.
+    - **A transzfer modern felfogása**: A klasszikus direkt átvitel helyett a kutatók (pl. Bransford és Schwartz) a transzfert ma már egyfajta **felkészültségként a jövőbeni tanulásra (Preparation for Future Learning - PFL)** értelmezik. Eszerint az előzetes, jól strukturált tudás elsősorban az új problémák gyorsabb megértésében és az új megoldási módszerek felfedezésében segít.
+    - Annak érdekében, hogy a diákok képesek legyenek a transzferre, kifejezetten a "transzfer érdekében történő tanításra" (teaching for transfer) van szükség.
+
+- **Képességek fejlesztése: Modellek és iskolai kísérletek**
+    - A gondolkodás fejlesztésének két fő irányzatát különböztetjük meg: a direkt (tartalomtól független) és az infúziós (tartalomba ágyazott) módszereket.
+    - **Direkt, tartalomtól független módszerek**: Ezek a programok önálló tréningként, tantárgyaktól elszigetelten fejlesztik a gondolkodást.
+        *   *CoRT program (Edward de Bono)*: Egyszerű, gyakorlatias gondolkodási folyamatokat tanít közvetlenül.
+        *   *Instrumental Enrichment - IE (Reuven Feuerstein)*: A tanulási potenciál mérésére és a lemaradók kognitív struktúráinak módosítására fókuszál papír-ceruza feladatokkal.
+        *   *Induktív gondolkodás fejlesztése (Karl Josef Klauer)*: Olyan tréning, amely a szabályszerűségek megtalálására, a hasonlóságok és különbségek felismerésére tanítja a diákokat, jelentősen növelve az intelligenciateszteken nyújtott teljesítményt.
+    - **Tartalomba ágyazott képességfejlesztés (műveletbeli gazdagítás)**: Ebben az esetben a fejlesztés a meglévő iskolai tantárgyak (pl. matematika, fizika, nyelvtan) oktatási folyamatába integrálva, "beágyazva" történik. 
+        *   A módszer lényege, hogy a diákok a hagyományos tananyagot olyan feladatokon keresztül sajátítják el, amelyek egyben kognitív műveleteiket (logikai, kombinatív és rendszerezési képességeiket) is aktivizálják.
+        *   Kiemelkedő példája a **CASE projekt (Cognitive Acceleration through Science Education)**, amely Piaget fejlődéselméletére alapozva a természettudományos nevelés keretein belül igyekezett felgyorsítani a diákok kognitív fejlődését, rendkívüli sikerrel.
+
+- **Taneszközök típusai és az IKT alkalmazása a szaktárgyak oktatásában**
+    - A 21. századi társadalom és munkaerőpiac alapvetően új igényeket támaszt: a puszta tények memorizálása helyett a **flexibilitás, a komplex problémamegoldás, a hatékony információkezelés, a kreativitás és a csoportmunka** (21. századi készségek) váltak kulcsfontosságúvá.
+    - **Az IKT integrációjának paradigmaváltása**: Az információs-kommunikációs technológiáknak az oktatás teljes területén meg kell jelenniük (kereszttantervi kompetenciaként), nem korlátozódhatnak csupán az informatika órákra. Ennek megvalósulásához azonban a puszta eszközbeszerzés kevés; a technológiának **katalizátorként** kell hatnia a pedagógiai módszertan, a tanár- és diákszerepek megújítására, nyitott tanulási környezetet teremtve.
+    - **A jövő oktatásának IKT trendjei és eszközei**:
+        *   **Nyílt forráskódú szoftverek (Open source)**: Ingyenesen elérhető, rugalmas keretrendszerek, amelyek mind az oktatásszervezést (pl. Moodle), mind az értékelést hatékonyabbá teszik.
+        *   **Web 2.0 technológiák és közösségi hálózatok**: Az "írható web" forradalma (blogok, wikik, podcastok, YouTube, közösségi oldalak) lehetővé teszi, hogy a diákok ne csupán passzív befogadók legyenek, hanem aktívan, közösen hozzanak létre és osszanak meg tartalmakat, ezáltal támogatva az informális tanulást és a kooperációt.
+        *   **Számítógép-alapú mérés és értékelés (CBT)**: Az oktatásban elengedhetetlen a gyors visszacsatolás, amelyet a számítógépes diagnosztikus és formatív mérések biztosítanak, sőt, a nagyszabású nemzetközi tesztelések (PISA, TIMSS) is egyre inkább ebbe az irányba tolódnak. 
+    - **A pedagógus feladata**: Az eszközöket (pl. digitális tábla, számítógép) nem célként, hanem a tanítás-tanulás hatékonyságát növelő, a diákok aktivitását serkentő pedagógiai eszközként kell a szaktárgyak oktatásában felhasználni.
+
+## C4. tétel: A pedagógiai folyamat tervezése
+
+> alaptanterv, kerettanterv, pedagógiai program és helyi tanterv; tanmenet, tematikus tervezés, óravázlat, foglalkozásterv; tanulási eredmény
+
+Magyarországon az oktatás tartalmi irányítása a rendszerváltás óta **kétpólusú tartalmi szabályozás** alapján működik, ami azt jelenti, hogy a pedagógiai folyamat tervezése során a központi és a helyi (intézményi, illetve tanári) döntések egyaránt érvényesülnek. A tervezés folyamata egymásra épülő szintekből áll: makroszintből (központi tantervek), mezoszintből (intézményi tervek), mikroszintből (tanári tervezés) és nanoszintből (egyéni tervezés).
+
+**Központi szabályozás (Makroszint): Alaptanterv és kerettanterv**
+
+-   **Nemzeti alaptanterv (NAT)**: Az oktatás tartalmi szabályozásának legfelsőbb, központi szintje. A NAT határozza meg a nevelés-oktatás elvi, tartalmi és szemléleti alapjait, a közvetítendő műveltség fő területeit és a kiemelt fejlesztési feladatokat. Fontos feladata a köznevelés tartalmi egységének megteremtése és az iskolák közötti átjárhatóság biztosítása. A NAT nem a napi pedagógiai gyakorlatot irányítja közvetlenül, hanem egy vázlatos műveltségi koncepciót ad. 
+-   **Kerettanterv**: A tartalmi szabályozás következő szintje, amely a NAT-ban megfogalmazott célokat és értékeket a képzési szakaszok sajátosságaihoz igazodva részletezi. A kerettantervek határozzák meg az egyes iskolatípusokban a tantárgyi rendszert, a tantárgyak témaköreit és tartalmát, a követelményeket, valamint a megvalósításhoz rendelkezésre álló időkeretet. Feladatuk, hogy kijelöljék az iskolák helyi tantervének elkészítéséhez szükséges szakmai kereteket.
+
+**Intézményi szabályozás (Mezoszint): Pedagógiai program és helyi tanterv**
+
+-   **Pedagógiai program**: Az egyes intézmények nevelő-oktató munkáját meghatározó dokumentum. Rögzíti az intézmény szellemiségét, sajátos értékeit, céljait és alapelveit (pl. egészségfejlesztés, differenciálás), továbbá tartalmazza a helyi tantervet és a felhasznált taneszközök listáját.
+-   **Helyi tanterv**: A pedagógiai program szerves része, amely a kerettantervek alapján készül el. Részletesen meghatározza az intézményben tanított tantárgyakat, azok óraszámát (óraterv), a tananyagot és a követelményeket évfolyamokra bontva, továbbá kitölti a kerettantervek által szabadon hagyott időkeretet.
+
+**Tanári tervezés (Mikroszint)**
+
+A tanári tervezés feladata, hogy a felsőbb szintű tantervi célokat megvalósítható tanítási-tanulási folyamattá alakítsa. A tervezés az alábbi egymásra épülő dokumentumokban testesül meg:
+
+-   **Tanmenet**: Egy adott tantárgy adott tanulócsoportra vagy évfolyamra vonatkozó, hosszú távú (tanévre vagy félévre szóló) munkaterve. A pedagógus a tanév elején készíti el, általában táblázatos formában. Tartalmazza a tantárgy célkitűzéseit, a tananyagot, az egyes tartalmi egységek feldolgozására szánt óraszámot, a követelményrendszert és a szükséges taneszközöket.
+-   **Tematikus terv (Tematikus tervezés)**: Egy-egy összefüggő tanulási-tanítási egység (témakör) részletes tanítási terve. Ez a dokumentum a témakört a céloktól az értékelésig bontja ki: meghatározza a konkrét ismereteket, képességfejlesztési célokat, a tanórák logikai sorrendjét, a fő didaktikai feladatokat, a munkaformákat, a módszereket és az ellenőrzés-értékelés módjait.
+-   **Foglalkozásterv**: Részletes tervezési dokumentum (amelyre leginkább a kezdő pedagógusoknak és tanárjelölteknek van szüksége), amely rögzíti egy adott tanóra céljait, felépítését, az alkalmazott módszereket, munkaformákat és eszközöket, valamint a pedagógusi és tanulói tevékenységek tömör, időbeosztással ellátott leírását.
+-   **Óravázlat**: A foglalkozástervnél rövidebb, vázlatos, forgatókönyvszerű tervezet, amely a tanítási óra konkrét feladatait, tevékenységformáit, eszközeit és időbeosztását tartalmazza, és amelyet a tapasztaltabb pedagógusok is gyakran használnak emlékeztetőként.
+
+Ezen felül létezik a nanoszintű tervezés is, melynek dokumentuma az **egyéni fejlesztési terv**. Ez a konkrét tanuló egyéni szükségleteire, előzetes tudására építve határoz meg személyre szabott fejlesztési célokat, feladatokat és tanulási eredményeket.
+
+**Célok, feladatok és a tanulási eredmény**
+
+A pedagógiai folyamat tervezésekor a pedagógusnak a tantervi elvárásokat konkrét, mérhető egységekre kell bontania:
+-   A **célok** általánosak, az elérendő, várt állapotot (pl. nyitottság kialakítása) jellemzik.
+-   A **feladatok** a pedagógus és az iskola teendőit fogalmazzák meg a célok elérése érdekében.
+-   A **követelmények** (vagy fejlesztési követelmények) a tanulókkal elsajátíttatandó ismereteket, képességeket és attitűdöket jelölik ki.
+
+A modern pedagógiai értékelés és tervezés szempontjából a legfontosabb kategória azonban a **tanulási eredmény**. A tanulási eredmény azt írja le, hogy a tanuló *mit ismer, mit ért meg, és mit képes megcsinálni* egy tanulási folyamat sikeres lezárulása után. 
+Míg a hagyományos célok sokszor általánosak, a tanulási eredménynek specifikusnak kell lennie, és a tanuló **megfigyelhető viselkedését** vagy annak produktumát kell megneveznie (pl. nem csak "ismerje meg a lexikonokat", hanem "angol-magyar online szótár segítségével egy adott szó főbb jelentéseit önállóan kikeresi"). A tanári tervezés során a tanulási eredmények pontos megfogalmazása teszi lehetővé a tanítási folyamat sikerességének (a tanulók tudásában bekövetkező változásnak) az objektív értékelését.
+
+## C5. tétel: A tanulás támogatása, szervezése és irányítása
+
+> a tanulás támogatása; önszabályozott tanulás; tanulóközpontú tanulási környezet; motivációelméletek, a motiváció és az érdeklődés fejlesztési lehetőségei; adaptív tanulásszervezés; nevelés-oktatási stratégiák, módszerek
+
+- **A tanulás modern értelmezése és a tanulás támogatása**
+    - A tanulás modern felfogása szerint a tanulás egy **aktív, interaktív, szándékos és önszabályozott folyamat**, amelynek eredményeként hosszan tartó, rugalmas és a gyakorlatban alkalmazható tudás jön létre.
+    - A konstruktív pedagógia értelmében a tanuló nem passzív befogadója az ismereteknek, hanem a környezettel való interakciók során **aktívan konstruálja meg tudását**. 
+    - A tanulás támogatásának fókuszában ma már a „tanulás tanulásának” (learning how to learn) elsajátíttatása áll, hogy a diákok képesek legyenek az egész életen át tartó tanulásra. A tanulás szociális (szituatív) megközelítése hangsúlyozza, hogy az eredményes megértés gyakran közös, megosztott tevékenység, így a **kooperatív tanulási szituációk** és a társas interakciók jelentősen növelik a tanulói teljesítményt.
+
+- **Az önszabályozott tanulás (Self-regulated learning)**
+    - **Fogalma:** Olyan komplex képességrendszer által megnyilvánuló folyamat, amelyben a tanulók a kitűzött céljaik elérése érdekében aktívan, tudatosan nyomon követik, kontrollálják és **szabályozzák kogníciójukat, motivációjukat, emóciójukat és viselkedésüket**.
+    - **Átfogó tanulásmodellek:**
+        - *Illeris kompetenciamodellje:* A tanulás három dimenzió (tartalom, ösztönzők, interakció) együttes működésén alapul. A tartalom a tudást és készségeket, az ösztönzők a motivációt és akaratot, az interakció pedig a szociális közeggel való kooperációt jelenti.
+        - *Fink szignifikáns tanulás modellje:* Hat, egymással összefonódó kategóriát határoz meg: alapvető tudás, alkalmazás, integrálás, humán dimenzió, emóciók/motivációk gondozása, és a tanulás tanulása.
+        - *Shell egyesített tanulásmodellje:* A munkamemória működését helyezi a középpontba, melynek kapacitását az előzetes tudás befolyásolja, működését pedig a motiváció és az emóciók irányítják.
+    - **Tanulási stratégiák az önszabályozásban:**
+        - **Kognitív stratégiák:** A tananyag rögzítését és feldolgozását segítik. Ide tartozik az *ismétlés* (információk kódolása), a *kidolgozás* (megértésre törekvés, új és régi tudás összekapcsolása), valamint a *megszervezés* (jegyzetelés, vázlatkészítés).
+        - **Metakognitív stratégiák:** A gondolkodás irányítására vonatkoznak. Három fő lépésük a *tervezés* (célok kiválasztása), a *nyomon követés/monitorozás* (a figyelem fenntartása, önmagunk tesztelése), és a *szabályozás/ellenőrzés* (hibák kijavítása).
+        - **Forráskezelő stratégiák:** A tanulás külső és belső környezetének menedzselése, mint például az időbeosztás, a tanulási környezet kialakítása, a kitartás fenntartása, valamint a tudatos segítségkérés.
+
+- **Motivációelméletek és az elsajátítási motiváció**
+    - A pedagógia a motivációt olyan személyiségfejlődést meghatározó tényezőnek tekinti, amely alapján döntést hozunk egy viselkedés megkezdéséről és folytatásáról.
+    - A klasszikus elméletek dichotómiákban gondolkodtak (pl. sikerorientált vs. kudarckerülő, illetve intrinzik/belső vs. extrinzik/külső motiváció).
+    - Az újabb kutatások középpontjában az **elsajátítási motívumok** állnak. Ezek veleszületett alapokkal bíró törekvések egy készség vagy képesség (pl. járás, olvasás) elsajátítására és begyakorlására. Megfelelő körülmények között mindaddig működnek, amíg a kihívás fennáll, és a feladat sikeres megoldása örömöt okoz.
+    - A hazai és nemzetközi vizsgálatok igazolják, hogy a diákok tanulási motivációja a 3. és 6. osztály környékén **jelentős mértékben csökkenni kezd**, ami rávilágít a társas környezet fejlesztő vagy gátló szerepének fontosságára.
+
+- **A szociális környezet hatása a motivációra és a tanulásra**
+    - **A család szerepe:** A tanulási motiváció fejlődésében döntő a szülői nevelési gyakorlat. A motiváció akkor erősödik, ha a szülő kielégíti a gyermek **kompetencia-, autonómia- és kötődésszükségletét**. A leghatékonyabb fejlesztés Vigotszkij **legközelebbi fejlődési zónájában (ZPD)** történik, vagyis amikor a gyermek olyan optimális kihívást jelentő feladatokat kap, amelyeket önállóan még nem, de szülői segítséggel már meg tud oldani. A túlszabályozó (túlzott külső ösztönzés, gyakori beavatkozás) vagy következetlen szülői magatartás gyengíti a gyermek énhatékonyságát és belső motivációját.
+    - **A pedagógus elvárásainak szerepe (Pygmalion-effektus):** A tanári elvárások önbeteljesítő jóslatként működnek. Ha a pedagógus (tévesen) alacsony képességűnek hisz egy diákot, kevesebb időt ad neki a válaszadásra, ritkábban dicséri, és egyszerűbb feladatokat ad neki, ami a tanuló motivációjának és teljesítményének tényleges romlásához vezet.
+    - **A kortársak és az osztályközösség hatása (Nagy Hal Kis Tó hatás):** A diákok tanulási énképét az osztálytársaik teljesítményéhez való viszonyítás (társas összehasonlítás) határozza meg. Ha egy diák egy átlagos vagy gyengébb osztályban jól teljesít, énképe pozitívabb lesz ("Nagy Hal Kis Tóban"). Ugyanez a diák egy elit, kiválóan teljesítő közösségben (ahol a többiek jobbak nála) jelentős énkép- és motivációcsökkenést élhet meg.
+    - **A kultúra hatása:** A motiváció kulturálisan beágyazott. Míg a nyugati kultúrákban a tanulók a sikert és kudarcot gyakran a veleszületett képességeknek tulajdonítják, a kelet-ázsiai kultúrák diákjai a teljesítményüket saját erőfeszítésük (szorgalmuk) eredményének tekintik. Bár a hazai roma tanulók motivációja sokszor gyengébbnek tűnik, a kutatások szerint ez nem a kulturális különbségből, hanem az egyidejűleg fennálló hátrányos szocioökonómiai helyzetből fakad.
+
+- **Adaptív tanulásszervezés és nevelés-oktatási stratégiák**
+    - A képességek szerinti **homogén csoportbontás (szelekció)** a kutatások szerint nem feltétlenül javítja a teljesítményt. A gyengébbekből álló ("lassan haladó") csoportokban a pedagógusok gyakran leegyszerűsített tananyagot adnak át, a memorizálásra fókuszálnak, és ritkábban fogadják el a diákok ötleteit, ami iskolaellenes attitűdhöz és a tanulási motiváció drasztikus romlásához vezet.
+    - **A motiváció és az érdeklődés fejlesztésének osztálytermi módszerei:** 
+        - A teljesítmény puszta osztályzása helyett a **segítő, formáló visszacsatolást (értékelést)** kell előtérbe helyezni.
+        - A diákoknak lehetőséget kell adni az autonómiára: biztosítani kell számukra a saját feladatválasztást, a tanulási folyamat megtervezését és saját munkájuk önértékelését.
+        - Adaptív tanulásszervezéssel olyan differenciált, személyre szóló feladatokat kell adni, amelyek **optimális kihívást** (sikerélményt, de erőfeszítést is) jelentenek, ezzel növelve a tanulók önhatékonyság-érzését.
+        - Kerülni kell a túlzott versenyeztetést; helyette **kooperatív és együttműködő csoportmunkákat** kell alkalmazni, ahol a szociális és tanulási célok egyaránt megvalósulhatnak, és a diákok egymás segítésén keresztül sajátíthatják el a tananyagot.
+
+## C6. tétel: A pedagógiai folyamatok és a tanulók értékelése
+
+> a pedagógiai értékelés típusai (funkciói), viszonyítási alapjai; a pedagógiai értékelés módszerei, eszközei; a tanulói értékelés módszerei
+
+- **A pedagógiai értékelés típusai (funkciói)**
+    -   **Diagnosztikus értékelés:** A tanítási-tanulási folyamat (egy téma vagy tanév) elején alkalmazzák. Célja a helyzetfeltárás, a tanulók előzetes tudásának, esetleges hiányosságainak feltérképezése, amely alapul szolgál a pedagógus tervezőmunkájához.
+    -   **Formatív (fejlesztő) értékelés:** A tanítási-tanulási folyamat állandó kísérője, folyamat közbeni értékelés. Célja a megerősítés, a tanulási igények meghatározása, a hibák feltárása és a diákok segítése a továbbhaladásban. Nagyon fontos jellemzője az interaktivitás: a tanulók aktív részesei a folyamatnak (pl. ön- és társértékelés révén).
+    -   **Szummatív (minősítő) értékelés:** A tanulási folyamat nevezetes szakaszainak (egy téma, félév vagy tanév) befejezésekor alkalmazzák. Elsődleges célja a minősítés, azaz a diák elért tudásállapotának rögzítése és a kitűzött követelményekhez való viszonyítása. 
+    -   *Pedagógiai alapelv:* Az osztálytermi gyakorlatban kiemelten fontos a fejlesztő és a minősítő értékelés egyértelmű, a diákok számára is világos szétválasztása, elkerülve azok összemosását.
+
+- **Az értékelés viszonyítási alapjai**
+    -   **Normaorientált értékelés:** A tanuló teljesítményét egy referenciacsoport (például az osztály, vagy egy országos mérés átlaga) teljesítményéhez viszonyítjuk. Ez megmutatja, hogy a diák az alsó, középső vagy felső teljesítménysávba tartozik-e, így kiválóan alkalmas rangsorolásra.
+    -   **Kritériumorientált értékelés:** A tanuló teljesítményét az előre meghatározott, pontosan definiált követelményekből (tanulási eredményekből) kiindulva határozzuk meg, függetlenül a csoport többi tagjától. Segítségével megállapítható, hogy a diák milyen szinten sajátította el az anyagot, és milyen gondolkodási műveletek elvégzésére képes.
+    -   **Önmagához viszonyított értékelés:** A tanuló aktuális teljesítményét a saját korábbi teljesítményéhez mérjük, figyelve az egyéni fejlődést (ez főként a fejlesztő értékelésnél bír nagy jelentőséggel). A hatékony értékelési rendszerben a tanár előre tisztázza, hogy mikor melyik viszonyítási módot alkalmazza.
+
+- **A pedagógiai értékelés módszerei és eszközei (A mérés)**
+    -  **Kérdőívek:** Elsősorban az affektív terület (motiváció, attitűdök, tanulási szokások) és a háttérváltozók (pl. családi háttér) vizsgálatára alkalmasak. Jellemzőjük, hogy nincs "helyes" vagy "helytelen" válasz, és a kitöltésük többnyire anonim.
+    -   **Tesztek:** Olyan mérőeszközök, amelyeknek egyértelműen kiértékelhető megoldásuk van, főként a kognitív (ismeret- és képességjellegű) tudást mérik, eredményük pedig pontokban kifejezhető, számszerűsíthető (kvantifikálható).
+        -   *Tesztek típusai mérési cél szerint:* A **diagnosztikus tesztek** egy tudásterületet próbálnak teljesen lefedni, hogy feladatonként/itemenként mutassák meg, mit tud a diák és mit nem. A **szummatív tesztek** (pl. egy érettségi) csak mintavételeznek a tananyagból, és a feladatok nehézsége alapján elsősorban minősítésre szolgálnak.
+        -   *Feladattípusok:* A tesztek állhatnak **zárt végű** (feleletválasztó, pl. alternatív vagy többszörös választás), ami a felismerést méri, és **nyílt végű** (feleletalkotó, pl. rövid válasz, esszé) feladatokból, amelyek a kapcsolást, kivitelezést és értelmezést mérik.
+    -   **A mérőeszközök jóságmutatói:** Ahhoz, hogy a mérési hiba torzító hatását csökkentsük, a teszteknek három kritériumnak kell megfelelniük:
+        -   *Objektivitás:* A teszteredmény független az értékelő, javító személytől.
+        -   *Reliabilitás (Megbízhatóság):* A mérés pontosságát, következetességét jelzi (például minél több itemből áll egy teszt, annál megbízhatóbb).
+        -   *Validitás (Érvényesség):* A teszt valóban azt a tudást méri-e, aminek a mérésére létrehozták (pl. egy matematika teszten ne a tanuló helyesírását pontozzuk).
+
+- **A tanulói értékelés módszerei a gyakorlatban**
+    - A diákok értékelését aszerint is csoportosíthatjuk, hogy ki végzi azt: beszélhetünk **belső értékelésről** (amikor a teljesítmény létrehozásában részt vevő tanár és diák értékel a saját céljaik alapján) és **külső értékelésről** (amikor független értékelők egy magasabb szintű elvárásrendszerhez, pl. országos méréshez viszonyítanak). A mindennapi módszerek a következők:
+
+    -   **Osztályozás:** Elsődleges (szummatív) funkciója a diák előrehaladásának adminisztratív dokumentálása. Gyakori probléma (diszfunkció), hogy a pedagógusok az osztályzást motiválásra vagy büntetésre használják. Ilyenkor a jegy már nem a tiszta tudást, hanem a diák szorgalmát, magatartását vagy személyiségét is tükrözi, ami rontja az értékelés validitását.
+    -   **Szöveges értékelés:** Bevezetése azért fontos, mert megelőzi, hogy (különösen az alsóbb évfolyamokon) a tanuló az érdemjegyet a saját személyisége értékeként fogja fel. A hatékony *szöveges fejlesztő értékelés* tartalmában komplex: először a pozitívumokat emeli ki, majd rámutat a hiányosságokra, végül konkrét javaslatokat fogalmaz meg a továbblépésre.
+    -   **Ön- és társértékelés:** A fejlesztő (formatív) értékelés alapköve. Ahhoz, hogy a diákok reálisan, és ne alul- vagy felülértékelve ítéljék meg saját vagy társuk munkáját, a tanárnak előre meg kell határoznia és tisztáznia kell az egyértelmű értékelési szempontrendszert.
+    -   **Portfólió:** Olyan célirányos dokumentumgyűjtemény (és a hozzá fűzött tanulói önreflexiók összessége), amely bemutatja a diák egy adott területen tett erőfeszítéseit, folyamatos fejlődését és eredményeit az idő múlásával.
+    -   **Vizsgák:** Előre meghirdetett követelmények és tisztázott módszerek szerint lebonyolított szummatív eljárások, melyek célja a rögzült tudás mérése. A vizsga lehet belső (pl. egy iskolai szintfelmérő, amit a helyi tanárok állítanak össze és javítanak), vagy külső (pl. az emelt szintű érettségi vagy a nyelvvizsga, ahol központi a feladatsor és külső bizottság értékel). Az írásbeli produktumok (pl. esszék) értékelésénél kiemelten fontos a részletes, kötött javítókulcs használata az objektivitás biztosítása érdekében.
+
+## C7. tétel: Kommunikáció, szakmai együttműködés és pályaidentitás
+
+> a tanári szerep értelmezési keretei; a pedagógiai kommunikáció főbb sajátosságai; pedagógusetika: jogi és a pedagógiai normativitás, etikai helyzetek kezelése (tapasztalatok, lehetőségek és korlátok)
+
+- **A tanári szerep értelmezési keretei és a szociális befolyásolás**
+    - A szerep a társadalom által elvárt viselkedés az adott helyzet kontextusában, amely egy meghatározott státuszhoz kapcsolódik. A tanárok személyisége nagymértékben konzisztens ezzel a szereppel; vagy azért választják a pályát, mert személyiségük eleve illik hozzá, vagy a szerep formálja azzá a személyiségüket. A "jó tanár" elfogadó, nagylelkű, érzelmileg stabil, és a büntetés helyett a pozitív oldalakra fókuszál.
+    - Az óvoda és az iskola **másodlagos szocializációs színtér**. Ellentétben a családdal, itt a tanár-diák viszony formális szerkezete nagy részben kizárja az intimitást és a spontaneitást.
+    - **A pedagógus befolyásolási forrásai (Szociális erő)**:
+        1. *Kényszerítő erő*: A büntetés képessége.
+        2. *Jutalmazó erő*: A pozitív megerősítés képessége.
+        3. *Legitim (törvényes) erő*: A diák elismeri, hogy a tanárnak joga van irányítani, neki pedig kötelessége engedelmeskedni.
+        4. *Vonatkoztatási (referens) erő*: A diák azonosul a tanárral, hasonlítani akar rá.
+        5. *Szakértői erő*: A tanár kompetenciájának, tudásának elismerése.
+    - **A befolyásolás szintjei (Kelman elmélete)**:
+        - *Behódolás*: A diák csak azért engedelmeskedik (pl. kényszerítő vagy jutalmazó erő hatására), hogy elkerülje a büntetést vagy megkapja a jutalmat. Csak a tanár jelenlétében működik.
+        - *Azonosulás (Identifikáció)*: A diák a tanár vonzó szerepe miatt veszi át a viselkedést, mert az beépül az énképébe.
+        - *Interiorizáció (Belsővé tétel)*: A legmagasabb szint. A tanár által közvetített értékek beépülnek a diák saját értékrendjébe. Ezt csak a hiteles, "szavahihető", megbízható és szakértő tanár képes elérni.
+
+- **A pedagógiai kommunikáció főbb sajátosságai**
+    - **Egyenlőtlen (aszimmetrikus) viszony**: A pedagógiai szituáció hatalmi szempontból egyenlőtlen, komplementer kapcsolat. A felnőtt (a tanár) mindig fölényben van a gyerekkel szemben. 
+    - **A cél a megváltoztatás**: A pedagógiai kommunikáció célja egyrészt az ismeretátadás (tanulás), másrészt a tanuló személyiségének és viselkedésének formálása, hogy zökkenőmentesen illeszkedjen a társadalmi normákhoz.
+    - **Kongruencia és hitelesség**: A hatékony kommunikáció elengedhetetlen feltétele a pedagógus kongruenciája, azaz a szavainak, cselekedeteinek és nem verbális (metakommunikatív) jelzéseinek teljes összhangja. Az inkongruens, "hátsó gondolatokkal" operáló (manipulatív) tanár hiteltelenné válik. A diákok elsősorban a metakommunikatív üzeneteket fogják fel, így az őszinte, nyílt kommunikáció teszi a tanárt megfelelő identifikációs (azonosulási) mintává.
+    - **Empátia (Beleélő megértés)**: A gyerekek életkoronként eltérő kódokban mozognak, beszélnek és fejezik ki feszültségeiket (pl. a kisgyerekek főleg nem verbálisan). A jó pedagógus bele tudja élni magát a diák lelkiállapotába, megérti a rejtett üzeneteket és a rendbontás "célmomentumát" (pl. hogy a zavaró viselkedés valójában a kortárscsoportnak szóló erődemonstráció, vagy otthoni feszültség levezetése).
+    - **Hatékony tanári kommunikáció a gyakorlatban**: A kiváló tanár optimalizálja az időt, folyamatosan követi az osztály reakcióit, non-verbális eszközökkel (pl. szemkontaktus, térközszabályozás) előzi meg a rendbontást. Kiemelt szerepe van a **pozitív megerősítésnek**, valamint a **konstruktív visszajelentésnek (feedback)**, amely támpontot ad a diáknak a fejlődéshez (pl. egy rávezető kérdés formájában).
+
+- **Pedagógusetika: jogi és pedagógiai normativitás, etikai helyzetek kezelése** *(Külső tudásbázis és a szerepelmélet alapján)*
+    - **Jogi normativitás**: A tanári szakmát szigorú jogszabályi keretek (pl. Köznevelési Törvény, Alaptörvény) határozzák meg. Ide tartozik a gyermek mindenek felett álló érdekének képviselete, az egyenlő bánásmód (diszkrimináció tilalma), az értékelés objektivitásának kötelessége, valamint a tanulók személyes adatainak védelme (titoktartási kötelezettség).
+    - **Pedagógiai és etikai normativitás**: A jogi szabályozáson túl a tanári pályaidentitás része a Nemzeti Pedagógus Kar Etikai Kódexe, amely morális iránymutatást ad. Ide tartozik a *pedagógiai tapintat* (a diák személyiségének, méltóságának tiszteletben tartása még a fegyelmezés során is), a kollégákkal való lojális szakmai együttműködés, és a példamutató magatartás (a tanár mint modell).
+    - **Etikai helyzetek és dilemmák kezelése**:
+        - *Hatalommal való visszaélés elkerülése*: Mivel az iskola alá-fölérendelt viszonyrendszer, a tanárnak ügyelnie kell arra, hogy a szankcionálási (büntető) jogkörét ne használja megtorlásra vagy a diák megalázására. A jó pedagógus a formális büntetések helyett kommunikációs eszközökkel szabályoz.
+        - *Titoktartás vs. Segítségnyújtás*: Ha a diák bizalmas információt oszt meg a tanárral (pl. családi bántalmazásról), a pedagógus dilemmába kerülhet a titoktartás és a gyermekvédelmi jelzőrendszer értesítésének kötelezettsége között. A jog és az etika ilyenkor a gyermek fizikai és lelki épségének védelmét (a jelzést) írja elő, de ezt a diákkal is transzparensen, empatikusan kell kommunikálni.
+        - *Szerepkonfliktusok*: Gyakran előfordul, hogy az iskola formális, merev elvárásai és a diák egyéni, pszichológiai szükségletei ütköznek. A tanár ilyenkor etikai kihívással néz szembe: végrehajtó hivatalnokként, vagy segítő emberként lépjen-e fel. Az identitásában stabil, hatékony tanár képes ezt a konfliktust az osztálytermi klíma és az empátia javára feloldani.
+
+## C8. tétel: Autonómia és felelősségvállalás
+
+> az iskola mint szervezet, a szervezet jellemzői; autonómia; engedelmeskedés a hatalomnak; a nevelőtestület mint csoport
+
+- **Az iskola mint szervezet és a szervezet jellemzői**
+    - Egy tanár sosem elszigetelten dolgozik, hanem egy intézmény, egy kollektíva tagjaként, ahol nevelési-oktatási céljait csak a kollégáival együttműködve valósíthatja meg.
+    - Az iskola szociológiai és pszichológiai értelemben is **szervezetnek** tekinthető, mivel rendelkezik a szervezetek alapvető ismérveivel:
+        - Van egy átfogó, közös célja (az oktatás és nevelés), amelynek érdekében működik.
+        - Tagjai között munka- és felelősségmegosztás van, munkájukat összehangoltan végzik.
+        - Különböző, jól definiált szerepek (pl. szaktanár, munkaközösség-vezető, igazgató) alakulnak ki benne.
+        - Felépítésében hierarchikus viszonyok (beosztottak és vezetők) figyelhetők meg.
+    - **Formális és informális működés**: Az iskola formális (hivatalos) működését a törvények mellett az intézményi dokumentumok (Szervezeti és Működési Szabályzat - SZMSZ, pedagógiai program, házirend) szabályozzák, amelyek megteremtik a stabil működés kereteit Ezt azonban mindig kiegészíti az informális működés, hiszen az emberi, személyközi kapcsolatok, valamint a szerepek egyéni értelmezései (például, hogy egy tanár miként fogja fel az osztályfőnöki feladatait) jelentősen befolyásolják a mindennapi gyakorlatot.
+
+- **A nevelőtestület mint csoport**
+    - Az iskola céljainak megvalósításáért felelős nevelőtestület egy **viszonylag állandó formális csoport**, amelyet hivatalosan az igazgató vezet. 
+    - Mivel csoportról van szó, a tantestületben is érvényesülnek a szociálpszichológiai csoportdinamikai törvényszerűségek: kialakulnak a belső normák, a szerepek, az informális viszonyok és a konfliktusok (például egy vezetőváltás során jelentős feszültségek és szembenállások jöhetnek létre a tagok között)
+    - A pedagógusok iskolai szervezetben mutatott motivációját és felelősségvállalását nemcsak az anyagi juttatások határozzák meg. A munkakedvet és az intézmény iránti elkötelezettséget nagymértékben befolyásolja a vezetővel és a kollégákkal való jó emberi kapcsolat, a szakmai fejlődés támogatása, az erkölcsi elismerés, és kiemelten a **szakmai autonómia** (például a taneszközök és módszerek szabad megválasztásának lehetősége). Ugyanígy a kihívást, nagyobb felelősséget jelentő feladatokkal (pl. tananyagfejlesztés, innovációk) való megbízás is növeli a tanárok bevonódását.
+
+- **Engedelmeskedés a hatalomnak: A tanári tekintély és a hatalom problémái**
+    - Az iskolai nevelés egyik legkritikusabb pontja az a jellemzően aszimmetrikus (alá-fölérendelt) viszony, amely a tanár és a diák között fennáll. 
+    - **Engedelmesség (Behódolás)**: A szociálpszichológiai laboratóriumi kísérletek (pl. Milgram-kísérlet) bebizonyították, hogy a tekintélynek való engedelmeskedést növeli a helyzet ideológiai igazolása, a természetes döntési pontok hiánya, a szociális normák és az állandó felügyelet megléte Az iskolában a kizárólag jutalmazásra és büntetésre épülő autokratikus tanári hatalom sokszor csak *behódolást* eredményez, amely csak addig tart, amíg a tanár (a felügyelet) jelen van
+    - **A hatalom és a tekintély átalakulása**: Míg a kisiskolásoknál a tanári pozícióból (hatalomból) fakadó tekintély még erős, a diákok életkorának növekedésével (serdülőkorban) a függőség és a hatalmon alapuló tekintély ereje fokozatosan csökken.
+    - A modern oktatásban a hatalomból fakadó, kikényszerített engedelmesség helyébe a személyes kvalitások, a **kölcsönös tisztelet és a szaktudás elismeréséből fakadó tekintélynek** kell lépnie. A serdülők már elvárják, hogy a tanár ne pusztán uralkodni akarjon felettük, hanem megértő, segítő (autonómiát támogató) attitűddel forduljon feléjük.
+    - Számolni kell a **reaktancia** (a befolyásolásnak, hatalomnak való ellenállás) jelenségével is: ha egy diák úgy érzi, hogy a tanár indokolatlanul korlátozza a személyes szabadságát (például diktatórikus szabályokkal), akkor puszta ellenállásból is megszegheti azokat, hogy helyreállítsa az autonómiáját.
+
+- **Autonómia és felelősségvállalás a tanulói csoportokban**
+    - Az iskola feladata, hogy a diákokban a külső kontrollt (a büntetéstől való félelmet) fokozatosan felváltsa a **belső kontroll** és az autonóm felelősségvállalás. 
+    - Az iskolai helyzetekben a belső kontroll attitűdöt és az önállóságot a szabályok diákokkal közös kialakításával, a helyzetek kiszámíthatóságának (bejósolhatóságának) növelésével, valamint komoly, felelősségvállalást igénylő feladatok adásával lehet a leghatékonyabban erősíteni.
+    - **Felelősségvállalás hiánya (Egyéniségvesztés)**: Csoportos helyzetekben, különösen tanári felügyelet nélkül, a diákok hajlamosak az *egyéniségvesztésre* és a *társas lazsálásra*. Mivel a felelősség megoszlik a csoport tagjai között, a tanulók olyan normaszegő, felelőtlen cselekedeteket (pl. rongálás, gyengébbek bántalmazása, lógás) is végrehajthatnak, amelyeket egyedül sosem tennének meg 
+    - **A pedagógus feladata**: Ezt a csoportos felelősséghárítást nem az állandó, merev felügyelettel és kényszerrel lehet a legjobban kezelni, hanem az **egyéni felelősség fokozásával**, a személyes emberi kapcsolatok építésével, valamint a csoportnormák tudatos, közös (demokratikus) formálásával.
